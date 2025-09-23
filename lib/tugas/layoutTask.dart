@@ -79,7 +79,6 @@ class Layout2 extends StatelessWidget {
             ),
 
             
-            // Posisikan di sini, di bawah teks, agar tidak menutupi.
             Align(
               alignment: const Alignment(0.9, 0.7),
               child: Container(
